@@ -1,0 +1,4 @@
+*.json
+*.ics
+node_modules/
+.env
